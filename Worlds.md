@@ -11,7 +11,7 @@ A World is an Object containing 4 variables:
 ## Size
 The size is a simple array of 2 elements, the x-size and y-size.
 ## 2D-array of tiles
-Tile[x-size][y-size] --> Tile
+Tile[x-size][y-size] --> [Tile](https://github.com/jRose703/projectClonemon/wiki/Worlds#tiles)
 ## 2D-array of entities
 Entity[x-size][y-size] --> Entity
 ## Boolean status
